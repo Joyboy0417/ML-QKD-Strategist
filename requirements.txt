@@ -1,0 +1,8 @@
+numpy
+qiskit
+qiskit-aer
+pandas
+scikit-learn
+joblib
+cryptographys
+cryptography

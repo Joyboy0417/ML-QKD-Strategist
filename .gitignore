@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv
+venv/
+venv_*/
+ENV/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Dataset
+*.csv
+
+# ML Model (often large)
+*.pkl
+ml_model/
